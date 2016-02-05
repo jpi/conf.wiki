@@ -1,3 +1,3 @@
 # My personal config
 
-* [command-lines]
+* [[command-lines]]
